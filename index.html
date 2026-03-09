@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Carta</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:url("predio-direito.jpg") center/cover no-repeat;
+font-family:Georgia, serif;
+}
+
+#envelope{
+background:#f6f1e7;
+padding:40px;
+border-radius:10px;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+font-size:22px;
+}
+
+#carta{
+display:none;
+background:#fffaf0;
+padding:50px;
+max-width:600px;
+line-height:1.6;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="envelope" onclick="abrirCarta()">
+💌 Abrir carta
+</div>
+
+<div id="carta">
+
+<p>
+Caterina,
+</p>
+
+<p>
+A caminhada na faculdade fica muito mais leve e fácil quando temos amigos ao nosso lado. Afinal, entre provas, trabalhos e surtos acadêmicos, é sempre melhor ter alguém para ajudar kkkkk.
+</p>
+
+<p>
+Por isso, pensei em ti como alguém que eu gostaria que estivesse ao meu lado durante esse período — com a promessa de não te incomodar todos os dias (mas talvez todas as semanas).
+</p>
+
+<p>
+Sendo assim, tenho uma pergunta de extrema importância pra ti:
+<p>
+
+<p style="font-size:24px; text-align:center; margin-top:40px;">
+Aceita ser minha madrinha nessa jornada?🎓🎓🎓
+</p>
+
+</div>
+
+<audio id="musica" src="friends.mp3"></audio>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+
+function abrirCarta(){
+
+document.getElementById("envelope").style.display="none";
+document.getElementById("carta").style.display="block";
+
+document.getElementById("musica").play();
+
+confetti({
+particleCount:200,
+spread:120,
+origin:{y:0.6}
+});
+
+}
+
+</script>
+
+</body>
+</html>
